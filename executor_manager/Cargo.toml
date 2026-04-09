@@ -31,7 +31,7 @@ serde_json = { workspace = true }
 serde_derive = { workspace = true }
 
 bytes = { workspace = true }
-wasmtime = "16"
+wasmtime = "24"
 wasmtime-wasi = "16"
 anyhow = "1"
 tokio-stream = { workspace = true }
