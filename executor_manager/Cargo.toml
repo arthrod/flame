@@ -32,7 +32,7 @@ serde_derive = { workspace = true }
 
 bytes = { workspace = true }
 wasmtime = "16"
-wasmtime-wasi = "16"
+wasmtime-wasi = "24"
 anyhow = "1"
 tokio-stream = { workspace = true }
 shellexpand = "3.1"
